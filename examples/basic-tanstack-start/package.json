@@ -1,0 +1,29 @@
+{
+  "name": "tr-analyzer-example-basic",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Basic TanStack Start example for route analysis",
+  "type": "module",
+  "scripts": {
+    "dev": "vinxi dev",
+    "build": "vinxi build",
+    "start": "vinxi start",
+    "analyze": "tr-analyzer analyze"
+  },
+  "dependencies": {
+    "@tanstack/react-router": "^1.62.0",
+    "@tanstack/start": "^1.62.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "vinxi": "^0.4.3"
+  },
+  "devDependencies": {
+    "@tr-analyzer/vite-plugin": "workspace:*",
+    "@types/node": "^22.8.4",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.3",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.10"
+  }
+}
