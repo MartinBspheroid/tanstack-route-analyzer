@@ -1,0 +1,42 @@
+{
+  "name": "@tanstack-route-analyzer/cli",
+  "version": "0.1.0",
+  "description": "CLI tool for TanStack Start route analysis",
+  "type": "module",
+  "bin": {
+    "tanstack-route-analyzer": "dist/cli.js"
+  },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "test": "vitest",
+    "test:unit": "vitest run",
+    "lint": "eslint src",
+    "typecheck": "tsc --noEmit",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "@tanstack-route-analyzer/core": "workspace:*",
+    "commander": "^12.1.0",
+    "chalk": "^5.3.0",
+    "inquirer": "^12.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.8.4",
+    "@types/inquirer": "^9.0.7",
+    "eslint": "^9.14.0",
+    "tsup": "^8.3.5",
+    "vitest": "^2.1.4"
+  }
+}
