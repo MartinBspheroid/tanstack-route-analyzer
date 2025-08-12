@@ -1,0 +1,98 @@
+[
+  {
+    "timestamp": 1754996178903,
+    "memoryTotal": 16263917568,
+    "memoryUsed": 5688107008,
+    "memoryFree": 10575810560,
+    "memoryUsagePercent": 34.973781588709045,
+    "memoryEfficiency": 65.02621841129096,
+    "cpuCount": 8,
+    "cpuLoad": 0.0075,
+    "platform": "linux",
+    "uptime": 1686239.76
+  },
+  {
+    "timestamp": 1754996208917,
+    "memoryTotal": 16263917568,
+    "memoryUsed": 5737410560,
+    "memoryFree": 10526507008,
+    "memoryUsagePercent": 35.27692842767856,
+    "memoryEfficiency": 64.72307157232143,
+    "cpuCount": 8,
+    "cpuLoad": 0.0275,
+    "platform": "linux",
+    "uptime": 1686269.77
+  },
+  {
+    "timestamp": 1754996238919,
+    "memoryTotal": 16263917568,
+    "memoryUsed": 5778849792,
+    "memoryFree": 10485067776,
+    "memoryUsagePercent": 35.53172086515091,
+    "memoryEfficiency": 64.4682791348491,
+    "cpuCount": 8,
+    "cpuLoad": 0.02375,
+    "platform": "linux",
+    "uptime": 1686299.77
+  },
+  {
+    "timestamp": 1754996268947,
+    "memoryTotal": 16263917568,
+    "memoryUsed": 5428625408,
+    "memoryFree": 10835292160,
+    "memoryUsagePercent": 33.37833818514346,
+    "memoryEfficiency": 66.62166181485654,
+    "cpuCount": 8,
+    "cpuLoad": 0.02125,
+    "platform": "linux",
+    "uptime": 1686329.8
+  },
+  {
+    "timestamp": 1754996298948,
+    "memoryTotal": 16263917568,
+    "memoryUsed": 5426126848,
+    "memoryFree": 10837790720,
+    "memoryUsagePercent": 33.362975588834466,
+    "memoryEfficiency": 66.63702441116553,
+    "cpuCount": 8,
+    "cpuLoad": 0.0125,
+    "platform": "linux",
+    "uptime": 1686359.8
+  },
+  {
+    "timestamp": 1754996328952,
+    "memoryTotal": 16263917568,
+    "memoryUsed": 5407387648,
+    "memoryFree": 10856529920,
+    "memoryUsagePercent": 33.24775611651698,
+    "memoryEfficiency": 66.75224388348302,
+    "cpuCount": 8,
+    "cpuLoad": 0.015,
+    "platform": "linux",
+    "uptime": 1686389.8
+  },
+  {
+    "timestamp": 1754996358982,
+    "memoryTotal": 16263917568,
+    "memoryUsed": 5611352064,
+    "memoryFree": 10652565504,
+    "memoryUsagePercent": 34.50184766701346,
+    "memoryEfficiency": 65.49815233298654,
+    "cpuCount": 8,
+    "cpuLoad": 0.025,
+    "platform": "linux",
+    "uptime": 1686419.83
+  },
+  {
+    "timestamp": 1754996389016,
+    "memoryTotal": 16263917568,
+    "memoryUsed": 5634166784,
+    "memoryFree": 10629750784,
+    "memoryUsagePercent": 34.64212580052349,
+    "memoryEfficiency": 65.35787419947651,
+    "cpuCount": 8,
+    "cpuLoad": 0.03125,
+    "platform": "linux",
+    "uptime": 1686449.87
+  }
+]
